@@ -1,116 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#020b1f"/>
-      <stop offset="1" stop-color="#0a2a66"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#1e88e5" stroke-opacity="0.12" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#42a5f5" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#42a5f5" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#42a5f5" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+  <rect width="1200" height="300" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#30363d"/>
 
-    <!-- Olho de IA -->
-    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#6b7684"/>
-      <stop offset="0.35" stop-color="#2a313b"/>
-      <stop offset="0.65" stop-color="#151a21"/>
-      <stop offset="1" stop-color="#4a5462"/>
-    </linearGradient>
-    <radialGradient id="metal" cx="0.4" cy="0.35" r="0.75">
-      <stop offset="0" stop-color="#2e3540"/>
-      <stop offset="0.6" stop-color="#12161c"/>
-      <stop offset="1" stop-color="#06080b"/>
-    </radialGradient>
-    <radialGradient id="lens" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.1" stop-color="#b3e5fc"/>
-      <stop offset="0.28" stop-color="#29b6f6"/>
-      <stop offset="0.55" stop-color="#0277bd"/>
-      <stop offset="0.82" stop-color="#012a5e"/>
-      <stop offset="1" stop-color="#000814"/>
-    </radialGradient>
-    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#42a5f5" stop-opacity="0.45"/>
-      <stop offset="0.6" stop-color="#1e88e5" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#1e88e5" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="lensGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="7" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.5"/>
-    </filter>
-  </defs>
+  <rect x="72" y="92" width="32" height="3" fill="#2f81f7"/>
 
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#grid)"/>
+  <text x="70" y="158" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="600" letter-spacing="-1" fill="#e6edf3">Pedro Thomas</text>
+  <text x="72" y="198" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#8b949e">Desenvolvedor C# .NET e Delphi · APIs REST · Azure DevOps</text>
+  <text x="72" y="242" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" letter-spacing="1" fill="#6e7681">CASCAVEL, PR  —  ENGENHARIA DE SOFTWARE, FAG</text>
 
-  <rect x="-300" y="0" width="300" height="300" fill="url(#scan)">
-    <animate attributeName="x" from="-300" to="1200" dur="6s" repeatCount="indefinite"/>
-  </rect>
-
-  <g font-family="Consolas, 'Courier New', monospace" filter="url(#glow)">
-    <text x="80" y="140" font-size="64" font-weight="bold" fill="#e3f2fd">
-      <tspan fill="#42a5f5">&gt;</tspan> Pedro Thomas<tspan fill="#42a5f5">_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan>
-    </text>
-    <text x="84" y="195" font-size="24" fill="#90caf9">
-      Desenvolvedor C# .NET · Delphi · APIs REST · Azure DevOps
-    </text>
+  <g transform="translate(1036,150)">
+    <circle r="62" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <circle r="50" fill="none" stroke="#21262d" stroke-width="1"/>
+    <circle r="36" fill="#05080c" stroke="#30363d" stroke-width="1.5"/>
+    <circle r="24" fill="#1f6feb"/>
+    <circle r="11" fill="#58a6ff"/>
+    <circle r="4" fill="#cae8ff"/>
+    <circle cx="-8" cy="-9" r="3" fill="#ffffff" fill-opacity="0.55"/>
   </g>
-
-  <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#64b5f6" fill-opacity="0.6">
-    <text x="84" y="250">// Cascavel-PR · Engenharia de Software @ FAG</text>
-    <text x="1116" y="250" text-anchor="end">status: online ●</text>
-  </g>
-
-  <!-- Olho de IA: corpo metálico escuro + lente azul luminosa -->
-  <g transform="translate(930,150)">
-    <circle r="118" fill="url(#halo)">
-      <animate attributeName="opacity" values="0.55;1;0.55" dur="4s" repeatCount="indefinite"/>
-    </circle>
-
-    <circle r="102" fill="none" stroke="#42a5f5" stroke-width="1.5" stroke-opacity="0.45" stroke-dasharray="3 11">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
-    </circle>
-    <path d="M-96,-22 A98,98 0 0 1 -22,-96 M96,22 A98,98 0 0 1 22,96" fill="none" stroke="#90caf9" stroke-width="2" stroke-opacity="0.35" stroke-linecap="round">
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
-    </path>
-
-    <circle r="86" fill="url(#rim)"/>
-    <circle r="80" fill="url(#metal)" stroke="#000" stroke-opacity="0.6" stroke-width="1"/>
-    <circle r="68" fill="none" stroke="#3a4350" stroke-width="1" stroke-opacity="0.7"/>
-
-    <g fill="#2b333e" stroke="#0a0d11" stroke-width="0.8">
-      <rect x="-2" y="-78" width="4" height="8" rx="1"/>
-      <rect x="-2" y="70" width="4" height="8" rx="1"/>
-      <rect x="-78" y="-2" width="8" height="4" rx="1"/>
-      <rect x="70" y="-2" width="8" height="4" rx="1"/>
-    </g>
-
-    <circle r="54" fill="#020407" stroke="#2c3440" stroke-width="2.5"/>
-    <circle r="49" fill="none" stroke="#0d47a1" stroke-width="1" stroke-opacity="0.6"/>
-
-    <g filter="url(#lensGlow)">
-      <circle r="42" fill="url(#lens)">
-        <animate attributeName="r" values="41;43;41" dur="4s" repeatCount="indefinite"/>
-      </circle>
-    </g>
-    <circle r="9" fill="#e1f5fe" filter="url(#soft)">
-      <animate attributeName="opacity" values="0.75;1;0.75" dur="4s" repeatCount="indefinite"/>
-    </circle>
-
-    <ellipse cx="-15" cy="-17" rx="11" ry="5.5" transform="rotate(-38 -15 -17)" fill="#ffffff" fill-opacity="0.22"/>
-    <path d="M-60,-42 A73,73 0 0 1 -30,-66" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round"/>
-  </g>
-
-  <rect x="0" y="296" width="1200" height="4" fill="#1e88e5"/>
 </svg>
