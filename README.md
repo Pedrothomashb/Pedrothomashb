@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Pedro Thomas — Desenvolvedor C# .NET · Delphi · APIs REST · Azure DevOps"/>
+</p>
+
 # Olá, eu sou o Pedro
 
 Desenvolvedor na **Coopavel**, onde trabalho com C# .NET, Delphi, APIs REST, sistemas web e DevOps no Azure DevOps.
